@@ -141,8 +141,8 @@ def ch(b,w,k,s,qt,gp):
  if len(M)==1:return M[0],C[0]
  if len(TT)>700000:TT.clear()
  h=hf(b,w,k,s,qt);pc=(b|w).bit_count()
- cap=14000 if pc>=20 else 18000 if pc>=13 else 26000 if pc>=7 else 40000
- rem=500000-SP
+ cap=18500 if pc>=20 else 24000 if pc>=13 else 34000 if pc>=7 else 52000
+ rem=650000-SP
  if rem<cap:cap=max(3000,rem)
  O=list(zip(M,C));bm,bc=O[0];n0=ND
  for dp in range(1,41):
