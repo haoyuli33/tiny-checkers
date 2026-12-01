@@ -18,7 +18,7 @@ for q in range(32):
 G=Random(987654321)
 Z=[G.getrandbits(64)for _ in range(128)]
 ZS=G.getrandbits(64)
-ZQ=[G.getrandbits(64)for _ in range(41)]
+ZQ=[G.getrandbits(64)for _ in range(48)]
 def jm(a,q,kg,d0,d1,oc,th,t,hi,M,C):
  y=0
  for d in range(d0,d1+1):
